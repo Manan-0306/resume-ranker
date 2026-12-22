@@ -1,0 +1,8 @@
+data/
+Resume/
+myresume/
+resumes/
+model.joblib
+ranking.csv
+job.txt
+*.zip
